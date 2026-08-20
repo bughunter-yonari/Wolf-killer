@@ -1,0 +1,18 @@
+settings =
+{
+    orientation =
+    {
+        default = "landscape",
+        supported =
+        {
+            "landscapeLeft",
+            "landscapeRight",
+        },
+    },
+
+    splashScreen =
+    {
+        enable = true,
+        image = "screen/splash.jpg",
+    },
+}
